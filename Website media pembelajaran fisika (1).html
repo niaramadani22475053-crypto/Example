@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Pembelajaran Interaktif Fisika & Termodinamika</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #0369a1 100%);
+            min-height: 100vh;
+            color: #f1f5f9;
+            overflow-x: hidden;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(6, 182, 212, 0.15);
+            border-color: rgba(6, 182, 212, 0.3);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-cyan-500 selection:text-slate-900">
+
+    <div class="w-full bg-gradient-to-r from-blue-700 via-cyan-600 to-indigo-700 py-6 shadow-xl relative overflow-hidden">
+        <div class="absolute inset-0 bg-[linear-gradient(to_right,#ffffff08_1px,transparent_1px),linear-gradient(to_bottom,#ffffff08_1px,transparent_1px)] bg-[size:20px_20px]"></div>
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-center gap-6 px-5 relative z-10">
+            <img src="https://cdn-icons-png.flaticon.com/512/2941/2941556.png" alt="Fisika" class="w-16 h-16 md:w-24 md:h-24 animate-bounce rounded-full bg-white p-2 shadow-xl">
+            <div class="text-center">
+                <h1 class="text-white text-2xl md:text-4xl font-black tracking-wide drop-shadow-md">
+                    Selamat Datang di Website Kelas XI MIPA
+                </h1>
+                <p class="text-cyan-100 text-sm md:text-lg mt-1 font-semibold">
+                    ⚛️ Media Pembelajaran Interaktif Fisika ⚛️
+                </p>
+                <p class="text-yellow-300 text-xs md:text-sm font-medium mt-1 bg-yellow-500/10 inline-block px-3 py-0.5 rounded-full border border-yellow-500/20">
+                    Belajar Lebih Menyenangkan dengan Teknologi Digital
+                </p>
+            </div>
+            <img src="https://cdn-icons-png.flaticon.com/512/2784/2784487.png" alt="Atom" class="w-16 h-16 md:w-24 md:h-24 animate-spin [animation-duration:6s] rounded-full bg-white p-2 shadow-xl">
+        </div>
+    </div>
+
+    <nav class="sticky top-0 z-50 bg-slate-950/80 border-b border-slate-800 backdrop-blur-md py-4 shadow-lg">
+        <div class="max-w-5xl mx-auto flex flex-wrap justify-center gap-4 md:gap-8 text-xs md:text-sm font-bold tracking-wider uppercase px-4">
+            <a href="#materi-termo" class="text-slate-300 hover:text-orange-400 transition flex items-center gap-1.5"><i class="fa-solid fa-fire text-orange-500"></i> Termodinamika</a>
+            <a href="#galeri" class="text-slate-300 hover:text-purple-400 transition flex items-center gap-1.5"><i class="fa-solid fa-flask text-purple-500"></i> Galeri Sains</a>
+            <a href="#game" class="text-slate-300 hover:text-cyan-400 transition flex items-center gap-1.5"><i class="fa-solid fa-rocket text-cyan-500"></i> Misi Game</a>
+            <a href="#video" class="text-slate-300 hover:text-amber-400 transition flex items-center gap-1.5"><i class="fa-solid fa-video text-amber-500"></i> Video</a>
+            <a href="#quiz" class="text-slate-300 hover:text-emerald-400 transition flex items-center gap-1.5"><i class="fa-solid fa-square-poll-horizontal text-emerald-500"></i> Kuis Evaluasi</a>
+        </div>
+    </nav>
+
+    <section class="max-w-6xl mx-auto px-6 py-12 flex flex-col md:flex-row items-center justify-center gap-12">
+        <div class="relative group">
+            <div class="absolute -inset-1 bg-gradient-to-r from-cyan-500 to-amber-500 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-1000"></div>
+            <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800" alt="Fisika Sains" class="relative w-full max-w-sm rounded-2xl shadow-2xl object-cover transform transition duration-500 group-hover:scale-102">
+        </div>
+        
+        <div class="max-w-xl text-center md:text-left">
+            <span class="text-xs bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 px-3 py-1 rounded-full uppercase font-bold tracking-widest">Ruang Belajar Digital</span>
+            <h2 class="text-3xl font-black text-white mt-3 mb-4">Selamat Datang di Lab Fisika Virtual! 👋</h2>
+            <p class="text-slate-300 text-sm md:text-base leading-relaxed mb-6">
+                Kembangkan pemahaman sainsmu melalui interaksi visual tingkat tinggi. Dengarkan materi secara otomatis menggunakan fitur audio, hitung rumus di laboratorium virtual, dan uji kemampuanmu di menu kuis interaktif.
+            </p>
+            <a href="#materi-termo" class="inline-flex items-center gap-2 bg-gradient-to-r from-cyan-500 to-teal-500 hover:from-cyan-400 hover:to-teal-400 text-slate-950 font-black px-6 py-3 rounded-xl transition shadow-lg shadow-cyan-500/20 active:scale-95">
+                Mulai Belajar Materi <i class="fa-solid fa-arrow-down animate-bounce ml-2"></i>
+            </a>
+        </div>
+    </section>
+
+    <main class="max-w-4xl mx-auto px-4 py-4 space-y-12 pb-24">
+
+        <div class="glass-card p-6 md:p-8 rounded-3xl mx-2" id="materi-termo">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 border-b border-slate-800 pb-4">
+                <h2 class="text-xl md:text-2xl font-bold text-orange-400 flex items-center gap-3">
+                    <i class="fa-solid fa-fire"></i> Materi: Sistem Termodinamika
+                </h2>
+                <button onclick="speakText('text-termo')" class="bg-orange-500 hover:bg-orange-400 text-slate-950 text-xs font-black px-4 py-2 rounded-xl flex items-center gap-2 transition self-start sm:self-auto shadow-lg shadow-orange-500/10">
+                    <i class="fa-solid fa-volume-high"></i> Dengarkan Materi
+                </button>
+            </div>
+
+            <div id="text-termo" class="text-slate-300 space-y-4 text-sm md:text-base leading-relaxed">
+                <p>
+                    Termodinamika merupakan cabang ilmu fisika yang mempelajari perpindahan energi kalor (panas) menjadi energi mekanik usaha luar serta perilaku sistem makroskopis gas:
+                </p>
+                <ul class="space-y-3 list-none pl-1 text-slate-400">
+                    <li class="flex items-start gap-2"><span class="text-orange-500 mt-1">🔹</span> <span><strong class="text-slate-200">Hukum I Termodinamika (Kekekalan Energi):</strong> Jumlah kalor yang diserap oleh sistem akan diubah menjadi usaha luar oleh gas beserta perubahan energi dalam sistem tersebut.</span></li>
+                    <li class="flex items-start gap-2"><span class="text-orange-500 mt-1">🔹</span> <span><strong class="text-slate-200">Proses Isotermal:</strong> Perubahan kondisi gas ideal yang berlangsung pada temperatur atau suhu konstan/tetap.</span></li>
+                    <li class="flex items-start gap-2"><span class="text-orange-500 mt-1">🔹</span> <span><strong class="text-slate-200">Proses Isobarik:</strong> Perubahan gas ideal yang berlangsung pada kondisi tekanan udara konstan/tetap.</span></li>
+                    <li class="flex items-start gap-2"><span class="text-orange-500 mt-1">🔹</span> <span><strong class="text-slate-200">Proses Isokhorik:</strong> Perubahan gas yang berlangsung pada kondisi volume wadah konstan/tetap (Usaha W = 0).</span></li>
+                </ul>
+                
+                <div class="my-6 p-5 bg-slate-950/60 rounded-2xl border border-slate-800/80 text-center shadow-inner">
+                    <span class="text-xs text-orange-400 font-mono tracking-widest block mb-2">Persamaan Hukum I Termodinamika</span>
+                    <div class="text-2xl font-black text-white tracking-widest bg-slate-900 inline-block px-6 py-2.5 rounded-xl border border-slate-800 shadow-md">
+                        Q = ΔU + W
+                    </div>
+                    <div class="text-xs text-slate-500 mt-3 flex flex-wrap justify-center gap-x-4 gap-y-1">
+                        <span><strong>Q</strong> = Kalor (Joule)</span>
+                        <span><strong>ΔU</strong> = Perubahan Energi Dalam (Joule)</span>
+                        <span><strong>W</strong> = Usaha Gas (Joule)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass-card p-6 md:p-8 rounded-3xl mx-2" id="galeri">
+            <h2 class="text-xl md:text-2xl font-bold text-purple-400 flex items-center gap-3 mb-6 border-b border-slate-800 pb-4">
+                <i class="fa-solid fa-images"></i> Galeri Eksperimen & Aplikasi
+            </h2>
+            
+            <div class="grid sm:grid-cols-2 gap-6">
+                <div class="bg-slate-950/40 p-4 rounded-2xl border border-slate-800/80 group flex flex-col justify-between">
+                    <div>
+                        <div class="overflow-hidden rounded-xl h-40 mb-3 relative">
+                            <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?w=500" alt="Siklus Carnot" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-60"></div>
+                        </div>
+                        <h3 id="t-galeri1" class="font-bold text-white text-base">Mesin Kalor (Siklus Carnot)</h3>
+                        <p class="text-xs text-slate-400 mt-1 mb-4 leading-relaxed">Model ideal siklus termodinamika yang mengubah seluruh energi panas menjadi energi gerak mekanik dengan tingkat efisiensi maksimal.</p>
+                    </div>
+                    <button onclick="speakText('t-galeri1')" class="text-xs bg-purple-500/10 text-purple-400 px-3 py-2 rounded-xl font-bold hover:bg-purple-500/20 transition flex items-center justify-center gap-2 border border-purple-500/20 w-full">
+                        <i class="fa-solid fa-volume-high text-[10px]"></i> Putar Audio Penjelasan
+                    </button>
+                </div>
+
+                <div class="bg-slate-950/40 p-4 rounded-2xl border border-slate-800/80 group flex flex-col justify-between">
+                    <div>
+                        <div class="overflow-hidden rounded-xl h-40 mb-3 relative">
+                            <img src="https://images.unsplash.com/photo-1585338107529-13afc5f02586?w=500" alt="Kinetik Gas" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-60"></div>
+                        </div>
+                        <h3 id="t-galeri2" class="font-bold text-white text-base">Simulasi Kinetik Teori Gas</h3>
+                        <p class="text-xs text-slate-400 mt-1 mb-4 leading-relaxed">Pengamatan gerakan acak partikel molekul gas ideal di dalam ruang tertutup saat dipicu oleh manipulasi suhu tinggi dan volume.</p>
+                    </div>
+                    <button onclick="speakText('t-galeri2')" class="text-xs bg-purple-500/10 text-purple-400 px-3 py-2 rounded-xl font-bold hover:bg-purple-500/20 transition flex items-center justify-center gap-2 border border-purple-500/20 w-full">
+                        <i class="fa-solid fa-volume-high text-[10px]"></i> Putar Audio Penjelasan
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass-card p-6 md:p-8 rounded-3xl mx-2" id="game">
+            <div class="w-full bg-slate-900/90 border border-cyan-500/30 rounded-2xl p-6 shadow-2xl relative overflow-hidden">
+                
+                <div id="screen-start" class="text-center py-6">
+                    <div class="inline-flex items-center justify-center w-20 h-20 bg-cyan-500/10 rounded-full border border-cyan-400/20 mb-4 animate-pulse">
+                        <i class="fa-solid fa-rocket text-4xl text-cyan-400"></i>
+                    </div>
+                    <h1 class="text-2xl md:text-3xl font-black tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-teal-300 to-indigo-400 uppercase">
+                        Misi Penyelamatan Antariksa
+                    </h1>
+                    <p class="text-slate-400 mt-2 text-xs md:text-sm">Jawab pertanyaan sains & matematika untuk meluncurkan roketmu!</p>
+                    
+                    <div class="mt-6 max-w-sm mx-auto">
+                        <label class="block text-left text-xs font-bold uppercase tracking-wider text-cyan-400 mb-2">Nama Kapten / Siswa:</label>
+                        <input type="text" id="playerName" placeholder="Masukkan namamu..." class="w-full bg-slate-950 border border-slate-800 focus:border-cyan-500 rounded-xl px-4 py-3 text-white outline-none transition text-center font-bold text-sm tracking-wide placeholder:font-normal placeholder:text-slate-600">
+                        
+                        <button onclick="startGame()" class="w-full mt-4 bg-gradient-to-r from-cyan-500 to-teal-400 hover:from-cyan-400 hover:to-teal-300 text-slate-950 font-black py-3.5 px-6 rounded-xl shadow-lg shadow-cyan-500/20 active:scale-98 transition duration-150 text-sm uppercase tracking-wider">
+                            <i class="fa-solid fa-play mr-1"></i> Mulai Petualangan
+                        </button>
+                    </div>
+                </div>
+
+                <div id="screen-game" class="hidden">
+                    <div class="flex justify-between items-center border-b border-slate-800 pb-3 mb-4">
+                        <div>
+                            <span class="text-[10px] font-mono text-slate-500 uppercase block">KAPTEN PILOT:</span>
+                            <h3 id="displayPlayerName" class="font-bold text-cyan-400 text-sm">-</h3>
+                        </div>
+                        <div class="text-right">
+                            <span class="text-[10px] font-mono text-slate-500 uppercase block">SKOR MISI:</span>
+                            <h3 id="displayScore" class="font-black text-amber-400 text-base">⭐ 0</h3>
+                        </div>
+                    </div>
+
+                    <div class="mb-5">
+                        <div class="flex justify-between text-[11px] font-mono text-slate-400 mb-1.5">
+                            <span id="questionProgress">Pertanyaan 1/5</span>
+                            <span id="timerText" class="text-rose-400 font-bold">⏰ Waktu: 15s</span>
+                        </div>
+                        <div class="w-full bg-slate-950 h-2.5 rounded-full overflow-hidden border border-slate-800">
+                            <div id="timerBar" class="bg-gradient-to-r from-cyan-500 to-teal-400 h-full transition-all duration-1000 ease-linear" style="width: 100%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-950/80 border border-slate-800/80 rounded-xl p-5 mb-4 shadow-inner">
+                        <h2 id="questionText" class="text-sm md:text-base font-semibold leading-relaxed text-slate-200">
+                            Memuat data navigasi antariksa...
+                        </h2>
+                    </div>
+
+                    <div id="optionsContainer" class="grid gap-2.5">
+                        </div>
+                </div>
+
+                <div id="screen-result" class="hidden text-center py-6">
+                    <div id="resultIcon" class="text-5xl mb-3">🎉</div>
+                    <h2 id="resultTitle" class="text-2xl font-black text-white">Misi Dirgantara Selesai!</h2>
+                    <p id="resultFeedback" class="text-slate-400 text-xs mt-1">Laporan penerbangan siap dikirim, Kapten!</p>
+
+                    <div class="inline-block bg-slate-950/90 border border-slate-800 rounded-2xl px-10 py-4 my-6 shadow-xl">
+                        <span class="text-[10px] font-mono text-cyan-400 tracking-widest block mb-1">SKOR AKHIR</span>
+                        <h1 id="finalScore" class="text-4xl font-black text-amber-400 tracking-wider">0</h1>
+                    </div>
+
+                    <div class="max-w-xs mx-auto">
+                        <button onclick="restartGame()" class="w-full bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 px-6 rounded-xl border border-slate-700 transition active:scale-95 text-xs uppercase tracking-wider">
+                            <i class="fa-solid fa-rotate-left mr-1"></i> Ulangi Misi Terbang
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="glass-card p-6 md:p-8 rounded-3xl mx-2" id="video">
+            <h2 class="text-xl md:text-2xl font-bold text-amber-400 flex items-center gap-3 mb-6 border-b border-slate-800 pb-4">
+                <i class="fa-solid fa-circle-play"></i> Video Animasi Pembelajaran
+            </h2>
+            <div class="rounded-2xl overflow-hidden shadow-2xl border border-slate-800 bg-black aspect-video">
+                <iframe width="100%" height="100%" src="https://www.youtube.com/embed/EqMYSmyeFEw" title="Video Pembelajaran Fisika" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen class="w-full h-full"></iframe>
+            </div>
+        </div>
+
+        <div class="glass-card p-6 md:p-8 rounded-3xl mx-2" id="quiz">
+            <h2 class="text-xl md:text-2xl font-bold text-emerald-400 flex items-center gap-3 mb-6 border-b border-slate-800 pb-4">
+                <i class="fa-solid fa-square-poll-horizontal"></i> Uji Pemahaman Fisika (10 Soal)
+            </h2>
+            <div class="bg-slate-950/50 p-5 md:p-6 rounded-2xl border border-slate-800/80 space-y-4">
+                
+                <div id="quiz-init" class="space-y-4">
+                    <div>
+                        <label for="inputNama" class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Nama Lengkap Siswa:</label>
+                        <input type="text" id="inputNama" placeholder="Ketik nama lengkap Anda..." class="w-full md:w-2/3 bg-slate-900 border border-slate-800 rounded-xl px-4 py-2.5 text-white placeholder-slate-600 text-sm focus:outline-none focus:border-emerald-500 transition">
+                    </div>
+                    <button onclick="mulaiKuis()" class="w-full md:w-auto bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black px-6 py-3 rounded-xl text-xs uppercase tracking-wider transition shadow-lg shadow-emerald-500/10">
+                        Buka Lembar Soal
+                    </button>
+                </div>
+
+                <div id="quiz-body" class="hidden">
+                    <div class="flex flex-wrap justify-between items-center text-xs text-slate-400 font-bold gap-2 mb-2">
+                        <span id="info-peserta" class="text-emerald-400">Siswa: -</span>
+                        <span id="info-progres" class="font-mono">Soal 1 dari 10</span>
+                    </div>
+                    
+                    <div class="w-full bg-slate-900 h-2 rounded-full mb-5 border border-slate-800 overflow-hidden">
+                        <div id="progress-bar" class="bg-emerald-500 h-full transition-all duration-300" style="width: 10%;"></div>
+                    </div>
+
+                    <div class="p-4 bg-slate-950 rounded-xl border border-slate-900 mb-4 shadow-inner">
+                        <p id="teks-pertanyaan" class="text-sm md:text-base font-medium text-slate-200 leading-relaxed"></p>
+                    </div>
+                    
+                    <div id="opsi-jawaban" class="space-y-2">
+                        </div>
+
+                    <div class="flex justify-between items-center mt-6 pt-4 border-t border-slate-900 gap-4">
+                        <button id="btn-prev" onclick="soalSebelumnya()" class="bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-300 font-bold px-4 py-2.5 rounded-xl text-xs uppercase transition disabled:opacity-20 disabled:cursor-not-allowed">
+                            <i class="fa-solid fa-arrow-left mr-1"></i> Kembali
+                        </button>
+                        <button id="btn-next" onclick="soalSelanjutnya()" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black px-5 py-2.5 rounded-xl text-xs uppercase tracking-wider transition">
+                            Selanjutnya <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div id="quiz-result" class="hidden text-center py-6 space-y-4">
+                    <div id="quiz-icon" class="text-5xl">🏆</div>
+                    <h3 id="hasil-nama" class="text-lg md:text-xl font-bold text-white">Evaluasi Selesai!</h3>
+                    <p id="hasil-status" class="text-xs text-slate-400 max-w-sm mx-auto">Jawaban Anda berhasil disimpan ke database lokal sistem sekolah virtual.</p>
+                    
+                     <div class="inline-block bg-slate-950/80 border border-slate-800 rounded-2xl px-12 py-5 my-2 shadow-inner">
+                        <span class="text-[10px] text-emerald-400 font-mono tracking-widest block mb-1" id="label-skor">SKOR EVALUASI</span>
+                        <h1 id="skor-akhir" class="text-4xl font-black text-emerald-400 font-mono">0</h1>
+                     </div>
+                     <div>
+                         <button onclick="resetKuis()" class="bg-slate-900 border border-slate-800 hover:bg-slate-800 px-5 py-2.5 rounded-xl text-xs font-bold uppercase text-slate-300 transition">
+                             Uji Ulang Kuis
+                         </button>
+                     </div>
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="w-full bg-slate-950 border-t border-slate-900 py-6 text-center text-xs text-slate-500">
+        <p>© 2026 Kelas XI MIPA - Media Edukasi Digital Fisika Termodinamika</p>
+    </footer>
+
+    <script>
+        // ==========================================
+        // FEATURE 1: TEXT-TO-SPEECH AUDIO
+        // ==========================================
+        function speakText(elementId) {
+            const element = document.getElementById(elementId);
+            if (!element) return;
+            
+            // Batalkan audio berjalan jika ada
+            window.speechSynthesis.cancel();
+            
+            const textToRead = element.innerText || element.textContent;
+            const utterance = new SpeechSynthesisUtterance(textToRead);
+            utterance.lang = 'id-ID'; // Menggunakan suara Bahasa Indonesia
+            utterance.rate = 1.0;
+            
+            window.speechSynthesis.speak(utterance);
+        }
+
+        // ==========================================
+        // FEATURE 2: SPACE SAVING MISSION (MINI GAME)
+        // ==========================================
+        const gameQuestions = [
+            { q: "Hukum Ke-0 Termodinamika utamanya mengatur tentang keadaan sistem yang mengalami...", a: ["Keseimbangan Termal", "Perubahan Tekanan", "Kebocoran Gas", "Kerja Mekanik Eksternal"], correct: 0 },
+            { q: "Ketika gas mengalami transformasi kondisi makro pada volume yang dibuat tetap/konstan, proses ini disebut...", a: ["Isobarik", "Isotermal", "Isokhorik", "Adiabatik"], correct: 2 },
+            { q: "Persamaan matematis untuk menghitung kapasitas usaha (W) luar pada proses Isobarik konstan adalah...", a: ["W = P × ΔV", "W = ΔU + Q", "W = 0", "W = V × ΔP"], correct: 0 },
+            { q: "Siklus teoritis ideal Carnot menggabungkan 4 tahapan proses struktural, yaitu...", a: ["2 Isotermal & 2 Isobarik", "2 Isotermal & 2 Adiabatik", "2 Isokhorik & 2 Adiabatik", "4 Tahap Kerja Isobarik"], correct: 1 },
+            { q: "Satuan operasional internasional (SI) standar untuk mengukur besaran temperatur mutlak gas adalah...", a: ["Fahrenheit", "Celsius", "Reamur", "Kelvin"], correct: 3 }
+        ];
+
+        let currentGameIndex = 0;
+        let gameScore = 0;
+        let gameTimer;
+        let timeLeft = 15;
+
+        function startGame() {
+            const nameInput = document.getElementById('playerName').value.trim();
+            if (!nameInput) {
+                alert("Harap masukkan nama Kapten terlebih dahulu!");
+                return;
+            }
+            document.getElementById('displayPlayerName').innerText = nameInput;
+            document.getElementById('screen-start').classList.add('hidden');
+            document.getElementById('screen-game').classList.remove('hidden');
+            
+            currentGameIndex = 0;
+            gameScore = 0;
+            loadGameQuestion();
+        }
+
+        function loadGameQuestion() {
+            clearInterval(gameTimer);
+            if (currentGameIndex >= gameQuestions.length) {
+                endGame();
+                return;
+            }
+
+            timeLeft = 15;
+            document.getElementById('timerText').innerText = `⏰ Waktu: ${timeLeft}s`;
+            document.getElementById('timerBar').style.width = '100%';
+            document.getElementById('questionProgress').innerText = `Pertanyaan ${currentGameIndex + 1}/${gameQuestions.length}`;
+            
+            const currentQ = gameQuestions[currentGameIndex];
+            document.getElementById('questionText').innerText = currentQ.q;
+            
+            const optionsContainer = document.getElementById('optionsContainer');
+            optionsContainer.innerHTML = '';
+            
+            currentQ.a.forEach((option, index) => {
+                const btn = document.createElement('button');
+                btn.className = "w-full text-left bg-slate-900 hover:bg-slate-800 border border-slate-800 hover:border-cyan-500/50 p-3 rounded-xl text-xs md:text-sm text-slate-300 transition duration-150 font-medium active:scale-[0.99]";
+                btn.innerHTML = `<span class="inline-block bg-slate-800 text-cyan-400 w-6 h-6 rounded-lg text-center leading-6 mr-3 font-mono font-bold">${String.fromCharCode(65 + index)}</span> ${option}`;
+                btn.onclick = () => checkGameAnswer(index);
+                optionsContainer.appendChild(btn);
+            });
+
+            gameTimer = setInterval(() => {
+                timeLeft--;
+                document.getElementById('timerText').innerText = `⏰ Waktu: ${timeLeft}s`;
+                document.getElementById('timerBar').style.width = `${(timeLeft / 15) * 100}%`;
+                
+                if (timeLeft <= 0) {
+                    clearInterval(gameTimer);
+                    currentGameIndex++;
+                    loadGameQuestion();
+                }
+            }, 1000);
+        }
+
+        function checkGameAnswer(selectedIndex) {
+            clearInterval(gameTimer);
+            const currentQ = gameQuestions[currentGameIndex];
+            if (selectedIndex === currentQ.correct) {
+                gameScore += 20;
+                document.getElementById('displayScore').innerText = `⭐ ${gameScore}`;
+            }
+            currentGameIndex++;
+            loadGameQuestion();
+        }
+
+        function endGame() {
+            document.getElementById('screen-game').classList.add('hidden');
+            document.getElementById('screen-result').classList.remove('hidden');
+            document.getElementById('finalScore').innerText = gameScore;
+            
+            const icon = document.getElementById('resultIcon');
+            const feedback = document.getElementById('resultFeedback');
+            if (gameScore >= 80) {
+                icon.innerText = "🚀🏆";
+                feedback.innerText = "Luar biasa Kapten! Navigasi antariksa Anda sempurna.";
+            } else if (gameScore >= 50) {
+                icon.innerText = "✈️";
+                feedback.innerText = "Misi berhasil diselesaikan, pertahankan performa Anda.";
+            } else {
+                icon.innerText = "📡";
+                feedback.innerText = "Roket kehilangan arah. Mari pelajari materi kembali!";
+            }
+        }
+
+        function restartGame() {
+            document.getElementById('screen-result').classList.add('hidden');
+            document.getElementById('screen-start').classList.remove('hidden');
+            document.getElementById('playerName').value = '';
+        }
+
+        // ==========================================
+        // FEATURE 3: COMPREHENSIVE 10-QUESTION QUIZ
+        // ==========================================
+        const quizQuestions = [
+            { q: "Ilmu fisika yang secara spesifik mempelajari konversi perpindahan energi kalor menjadi gerak mekanik disebut...", a: ["Mekanika Fluida", "Optik Geometri", "Termodinamika", "Astronomi Fisika"], correct: 2 },
+            { q: "Hukum Pertama Termodinamika pada dasarnya merupakan manifestasi dari hukum universal tentang...", a: ["Kekekalan Momentum", "Kekekalan Energi", "Kekekalan Massa", "Kelembaman Massa"], correct: 1 },
+            { q: "Bila sistem gas melepaskan kalor ke lingkungan sekitar sebesar 400 J, maka tanda parameter Q adalah...", a: ["Q bernilai positif (+)", "Q bernilai nol (0)", "Q bernilai negatif (-)", "Q bernilai tak terhingga"], correct: 2 },
+            { q: "Pada proses Isokhorik, nilai volume dijaga tetap konstan. Berapakah nilai usaha (W) yang diproduksi sistem?", a: ["W = Maksimal", "W = Nol (0)", "W = Kalor Termal", "W = Negatif"], correct: 1 },
+            { q: "Proses perubahan parameter gas ideal yang terjadi tanpa adanya pertukaran kalor antara sistem dan lingkungan disebut...", a: ["Isotermal", "Isobarik", "Isokhorik", "Adiabatik"], correct: 3 },
+            { q: "Gas menyerap kalor 1000 J dan melakukan usaha luar 400 J. Hitung perubahan energi dalam (ΔU) sistem gas!", a: ["1400 Joule", "600 Joule", "400 Joule", "-600 Joule"], correct: 1 },
+            { q: "Formulasi komparasi efisiensi maksimum sebuah mesin kalor nyata dirumuskan pertama kali lewat teori siklus...", a: ["Siklus Diesel", "Siklus Otto", "Siklus Carnot", "Siklus Rankine"], correct: 2 },
+            { q: "Pada proses Isotermal (suhu konstan), bagaimana karakteristik perubahan energi dalam (ΔU) gas ideal?", a: ["ΔU selalu naik", "ΔU bernilai Nol (ΔU = 0)", "ΔU bernilai negatif", "ΔU bernilai sama dengan Q"], correct: 1 },
+            { q: "Alat mesin teknologi domestik yang prinsip operasionalnya merupakan kebalikan dari mesin kalor Carnot adalah...", a: ["Mesin Diesel", "Pembangkit Listrik", "Kulkas / Refrigerator", "Motor Bakar"], correct: 2 },
+            { q: "Hukum Kedua Termodinamika menyatakan bahwa aliran kalor secara alamiah/spontan selalu bergerak dari...", a: ["Suhu rendah ke tinggi", "Suhu tinggi ke rendah", "Tekanan rendah ke tinggi", "Volume besar ke kecil"], correct: 1 }
+        ];
+
+        let currentQuizIndex = 0;
+        let quizAnswers = new Array(quizQuestions.length).fill(null);
+        let namaSiswa = "";
+
+        function mulaiKuis() {
+            const input = document.getElementById('inputNama').value.trim();
+            if (!input) {
+                alert("Mohon masukkan nama lengkap Anda untuk memulai evaluasi!");
+                return;
+            }
+            namaSiswa = input;
+            document.getElementById('info-peserta').innerText = `Siswa: ${namaSiswa}`;
+            document.getElementById('quiz-init').classList.add('hidden');
+            document.getElementById('quiz-body').classList.remove('hidden');
+            
+            currentQuizIndex = 0;
+            quizAnswers.fill(null);
+            tampilkanSoalKuis();
+        }
+
+        function tampilkanSoalKuis() {
+            document.getElementById('info-progres').innerText = `Soal ${currentQuizIndex + 1} dari ${quizQuestions.length}`;
+            document.getElementById('progress-bar').style.width = `${((currentQuizIndex + 1) / quizQuestions.length) * 100}%`;
+            
+            const qData = quizQuestions[currentQuizIndex];
+            document.getElementById('teks-pertanyaan').innerText = qData.q;
+            
+            const opsiContainer = document.getElementById('opsi-jawaban');
+            opsiContainer.innerHTML = '';
+            
+            qData.a.forEach((opsi, idx) => {
+                const isSelected = quizAnswers[currentQuizIndex] === idx;
+                const btn = document.createElement('button');
+                btn.className = `w-full text-left p-3 rounded-xl text-xs md:text-sm transition flex items-center border ${
+                    isSelected 
+                    ? 'bg-emerald-500/20 text-emerald-400 border-emerald-500 font-bold' 
+                    : 'bg-slate-900 border-slate-800 text-slate-300 hover:bg-slate-800'
+                }`;
+                btn.innerHTML = `<span class="w-5 h-5 rounded-full text-[10px] inline-flex items-center justify-center mr-3 ${isSelected ? 'bg-emerald-500 text-slate-950 font-bold' : 'bg-slate-800 text-slate-400'}">${String.fromCharCode(65 + idx)}</span> ${opsi}`;
+                btn.onclick = () => pilihJawabanKuis(idx);
+                opsiContainer.appendChild(btn);
+            });
+
+            // Handle visibilitas/disabled tombol navigasi
+            document.getElementById('btn-prev').disabled = currentQuizIndex === 0;
+            
+            const nextBtn = document.getElementById('btn-next');
+            if (currentQuizIndex === quizQuestions.length - 1) {
+                nextBtn.innerHTML = `Selesai & Kirim <i class="fa-solid fa-paper-plane ml-1"></i>`;
+                nextBtn.className = "bg-gradient-to-r from-emerald-500 to-teal-500 text-slate-950 font-black px-5 py-2.5 rounded-xl text-xs uppercase tracking-wider transition";
+            } else {
+                nextBtn.innerHTML = `Selanjutnya <i class="fa-solid fa-arrow-right ml-1"></i>`;
+                nextBtn.className = "bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black px-5 py-2.5 rounded-xl text-xs uppercase tracking-wider transition";
+            }
+        }
+
+        function pilihJawabanKuis(idx) {
+            quizAnswers[currentQuizIndex] = idx;
+            tampilkanSoalKuis();
+        }
+
+        function soalSebelumnya() {
+            if (currentQuizIndex > 0) {
+                currentQuizIndex--;
+                tampilkanSoalKuis();
+            }
+        }
+
+        function soalSelanjutnya() {
+            if (quizAnswers[currentQuizIndex] === null) {
+                alert("Pilihlah salah satu jawaban terlebih dahulu sebelum melanjutkan!");
+                return;
+            }
+
+            if (currentQuizIndex < quizQuestions.length - 1) {
+                currentQuizIndex++;
+                tampilkanSoalKuis();
+            } else {
+                hitungSkorKuis();
+            }
+        }
+
+        function hitungSkorKuis() {
+            let totalBenar = 0;
+            quizQuestions.forEach((q, index) => {
+                if (quizAnswers[index] === q.correct) {
+                    totalBenar++;
+                }
+            });
+
+            const skorAkhir = Math.round((totalBenar / quizQuestions.length) * 100);
+            
+            document.getElementById('quiz-body').classList.add('hidden');
+            document.getElementById('quiz-result').classList.remove('hidden');
+            document.getElementById('skor-akhir').innerText = skorAkhir;
+            document.getElementById('hasil-nama').innerText = `Hebat, ${namaSiswa}!`;
+        }
+
+        function resetKuis() {
+            document.getElementById('quiz-result').classList.add('hidden');
+            document.getElementById('quiz-init').classList.remove('hidden');
+            document.getElementById('inputNama').value = '';
+        }
+    </script>
+</body>
+</html>
